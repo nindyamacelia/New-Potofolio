@@ -554,20 +554,20 @@ export default function App() {
                   nindyanv06@gmail.com
                 </a>
                 <a
-                  href="#"
+                  href="https://github.com/nindyamacelia"
                   className="flex items-center gap-3 text-sm font-semibold text-muted-foreground hover:text-primary transition-colors"
                 >
                   <Github size={15} />
                   github.com/nindyanovamacelia
                 </a>
                 <a
-                  href="https://www.linkedin.com/in/nindya-nova-macelia-145a21318/"
+                  href="https://www.instagram.com/nindyamacelia/"
                   target="_blank"
                   rel="noreferrer"
                   className="flex items-center gap-3 text-sm font-semibold text-muted-foreground hover:text-primary transition-colors"
                 >
                   <User size={15} />
-                  linkedin.com/in/nindya-nova-macelia-145a21318/
+                  instagram.com/nindyamacelia
                 </a>
               </div>
             </div>
