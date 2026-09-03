@@ -83,6 +83,14 @@ const EXPERIENCES: Experience[] = [
   },
   {
     id: 2,
+    role: "Computer Trainer for Child and Subject Trainer for Children",
+    company: "Home Course",
+    period: "Jan 2026 – Present",
+    description: "Training children to learn and practice basic computer skills, and assisting them with their elementary school coursework.",
+    tech: ["Microsoft Word", "Typing, Basic Computer Skills, Knowledge, Math, English"],
+  },
+  {
+    id: 3,
     role: "Building First Automation Hacking Pipeline",
     company: "GDGoC (Google Developer on Campus) UIN Jakarta",
     period: "Jul 2026",
@@ -90,20 +98,12 @@ const EXPERIENCES: Experience[] = [
     tech: ["Ethical Hacking", "Web Security", "Scripting"],
   },
   {
-    id: 3,
+    id: 4,
     role: "SISTECH (Sisters in Tech) Mentee – Front-End Engineering",
     company: "RISTEK Fakultas Ilmu Komputer, Universitas Indonesia",
-    period: "Jun 2026 – Present",
+    period: "Jun 2026 – Agst 2026",
     description: "Implemented mapping concepts to display data, search/filter features, conditional rendering, React controlled forms, and reusable components deployed to Vercel; developed an e-commerce front-end consuming product, store, category, and brand data from third-party APIs via the Fetch API; and built a website with features supporting 'Safer Spaces for Women'.",
     tech: ["React", "Next.js", "Fetch API", "Vercel"],
-  },
-  {
-    id: 4,
-    role: "Computer Trainer for Child and Subject Trainer for Children",
-    company: "Home Course",
-    period: "Jan 2026 – Present",
-    description: "Training children to learn and practice basic computer skills, and assisting them with their elementary school coursework.",
-    tech: ["Microsoft Word", "Typing"],
   },
   {
     id: 5,
